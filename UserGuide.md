@@ -50,3 +50,6 @@ MySQL Admin Login: root / YOUR_INSTANCE_ID
 
 Cachet causes 500 error when it has no component. Please register something.
 
+### I saw warning `[object Object]` daring installation.
+
+This message is shown when your password is too weak. Please enter stronger password.
